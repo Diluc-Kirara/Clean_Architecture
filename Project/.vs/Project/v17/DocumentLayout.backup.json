@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98F6E2A0-21E7-63F3-0D83-DE1D77E6CFE2}|src\\Project.Application\\Project.Application.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\g11\\project\\src\\project.application\\services\\iprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98F6E2A0-21E7-63F3-0D83-DE1D77E6CFE2}|src\\Project.Application\\Project.Application.csproj|solutionrelative:src\\project.application\\services\\iprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98F6E2A0-21E7-63F3-0D83-DE1D77E6CFE2}|src\\Project.Application\\Project.Application.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\g11\\project\\src\\project.application\\dtos\\projectfilterparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98F6E2A0-21E7-63F3-0D83-DE1D77E6CFE2}|src\\Project.Application\\Project.Application.csproj|solutionrelative:src\\project.application\\dtos\\projectfilterparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D0D4941-176B-7512-2DA8-883E43E84FC7}|src\\Project.Infrastructure\\Project.Infrastructure.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\g11\\project\\src\\project.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D0D4941-176B-7512-2DA8-883E43E84FC7}|src\\Project.Infrastructure\\Project.Infrastructure.csproj|solutionrelative:src\\project.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D0D4941-176B-7512-2DA8-883E43E84FC7}|src\\Project.Infrastructure\\Project.Infrastructure.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\g11\\project\\src\\project.infrastructure\\persistance\\repositories\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D0D4941-176B-7512-2DA8-883E43E84FC7}|src\\Project.Infrastructure\\Project.Infrastructure.csproj|solutionrelative:src\\project.infrastructure\\persistance\\repositories\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D0D4941-176B-7512-2DA8-883E43E84FC7}|src\\Project.Infrastructure\\Project.Infrastructure.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\g11\\project\\src\\project.infrastructure\\persistance\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D0D4941-176B-7512-2DA8-883E43E84FC7}|src\\Project.Infrastructure\\Project.Infrastructure.csproj|solutionrelative:src\\project.infrastructure\\persistance\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98F6E2A0-21E7-63F3-0D83-DE1D77E6CFE2}|src\\Project.Application\\Project.Application.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\g11\\project\\src\\project.application\\interfaces\\iprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98F6E2A0-21E7-63F3-0D83-DE1D77E6CFE2}|src\\Project.Application\\Project.Application.csproj|solutionrelative:src\\project.application\\interfaces\\iprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8A4CC68-E393-ED28-7C75-396D5193B9E5}|src\\Project.Api\\Project.Api.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\g11\\project\\src\\project.api\\endpoints\\projectendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8A4CC68-E393-ED28-7C75-396D5193B9E5}|src\\Project.Api\\Project.Api.csproj|solutionrelative:src\\project.api\\endpoints\\projectendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IProjectService.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\src\\Project.Application\\Services\\IProjectService.cs",
+              "RelativeDocumentMoniker": "src\\Project.Application\\Services\\IProjectService.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\src\\Project.Application\\Services\\IProjectService.cs",
+              "RelativeToolTip": "src\\Project.Application\\Services\\IProjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:02:30.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProjectFilterParams.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\src\\Project.Application\\Dtos\\ProjectFilterParams.cs",
+              "RelativeDocumentMoniker": "src\\Project.Application\\Dtos\\ProjectFilterParams.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\src\\Project.Application\\Dtos\\ProjectFilterParams.cs",
+              "RelativeToolTip": "src\\Project.Application\\Dtos\\ProjectFilterParams.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:01:26.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\src\\Project.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\Project.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\src\\Project.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\Project.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:57:03.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProjectRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\src\\Project.Infrastructure\\Persistance\\Repositories\\ProjectRepository.cs",
+              "RelativeDocumentMoniker": "src\\Project.Infrastructure\\Persistance\\Repositories\\ProjectRepository.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\src\\Project.Infrastructure\\Persistance\\Repositories\\ProjectRepository.cs",
+              "RelativeToolTip": "src\\Project.Infrastructure\\Persistance\\Repositories\\ProjectRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:53:24.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\src\\Project.Infrastructure\\Persistance\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\Project.Infrastructure\\Persistance\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\src\\Project.Infrastructure\\Persistance\\AppDbContext.cs",
+              "RelativeToolTip": "src\\Project.Infrastructure\\Persistance\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:51:13.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProjectRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\src\\Project.Application\\Interfaces\\IProjectRepository.cs",
+              "RelativeDocumentMoniker": "src\\Project.Application\\Interfaces\\IProjectRepository.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\src\\Project.Application\\Interfaces\\IProjectRepository.cs",
+              "RelativeToolTip": "src\\Project.Application\\Interfaces\\IProjectRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:45:31.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProjectEndpoint.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\src\\Project.Api\\Endpoints\\ProjectEndpoint.cs",
+              "RelativeDocumentMoniker": "src\\Project.Api\\Endpoints\\ProjectEndpoint.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\G11\\Project\\src\\Project.Api\\Endpoints\\ProjectEndpoint.cs",
+              "RelativeToolTip": "src\\Project.Api\\Endpoints\\ProjectEndpoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:26:36.435Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

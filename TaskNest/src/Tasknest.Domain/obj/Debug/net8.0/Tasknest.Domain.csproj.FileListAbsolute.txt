@@ -1,0 +1,11 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\TaskNest\src\Tasknest.Domain\bin\Debug\net8.0\Tasknest.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\TaskNest\src\Tasknest.Domain\bin\Debug\net8.0\Tasknest.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\TaskNest\src\Tasknest.Domain\bin\Debug\net8.0\Tasknest.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\TaskNest\src\Tasknest.Domain\obj\Debug\net8.0\Tasknest.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\TaskNest\src\Tasknest.Domain\obj\Debug\net8.0\Tasknest.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\TaskNest\src\Tasknest.Domain\obj\Debug\net8.0\Tasknest.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\TaskNest\src\Tasknest.Domain\obj\Debug\net8.0\Tasknest.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\TaskNest\src\Tasknest.Domain\obj\Debug\net8.0\Tasknest.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\TaskNest\src\Tasknest.Domain\obj\Debug\net8.0\refint\Tasknest.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\TaskNest\src\Tasknest.Domain\obj\Debug\net8.0\Tasknest.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\TaskNest\src\Tasknest.Domain\obj\Debug\net8.0\ref\Tasknest.Domain.dll

@@ -1,0 +1,17 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\obj\Debug\net8.0\BlogPost.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\obj\Debug\net8.0\BlogPost.Application.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\obj\Debug\net8.0\BlogPost.Application.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\obj\Debug\net8.0\BlogPost.Application.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\bin\Debug\net8.0\BlogPost.Application.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\bin\Debug\net8.0\BlogPost.Application.runtimeconfig.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\bin\Debug\net8.0\BlogPost.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\bin\Debug\net8.0\BlogPost.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\obj\Debug\net8.0\BlogPost.Application.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\obj\Debug\net8.0\BlogPost.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\obj\Debug\net8.0\refint\BlogPost.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\obj\Debug\net8.0\BlogPost.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\obj\Debug\net8.0\BlogPost.Application.genruntimeconfig.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\obj\Debug\net8.0\ref\BlogPost.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\bin\Debug\net8.0\BlogPost.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\bin\Debug\net8.0\BlogPost.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Application\obj\Debug\net8.0\BlogPost.72B38BEE.Up2Date

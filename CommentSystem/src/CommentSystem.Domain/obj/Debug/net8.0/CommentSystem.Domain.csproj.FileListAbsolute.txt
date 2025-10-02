@@ -1,0 +1,11 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\CommentSystem\src\CommentSystem.Domain\bin\Debug\net8.0\CommentSystem.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\CommentSystem\src\CommentSystem.Domain\bin\Debug\net8.0\CommentSystem.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\CommentSystem\src\CommentSystem.Domain\bin\Debug\net8.0\CommentSystem.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\CommentSystem\src\CommentSystem.Domain\obj\Debug\net8.0\CommentSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\CommentSystem\src\CommentSystem.Domain\obj\Debug\net8.0\CommentSystem.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\CommentSystem\src\CommentSystem.Domain\obj\Debug\net8.0\CommentSystem.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\CommentSystem\src\CommentSystem.Domain\obj\Debug\net8.0\CommentSystem.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\CommentSystem\src\CommentSystem.Domain\obj\Debug\net8.0\CommentSystem.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\CommentSystem\src\CommentSystem.Domain\obj\Debug\net8.0\refint\CommentSystem.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\CommentSystem\src\CommentSystem.Domain\obj\Debug\net8.0\CommentSystem.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\CommentSystem\src\CommentSystem.Domain\obj\Debug\net8.0\ref\CommentSystem.Domain.dll

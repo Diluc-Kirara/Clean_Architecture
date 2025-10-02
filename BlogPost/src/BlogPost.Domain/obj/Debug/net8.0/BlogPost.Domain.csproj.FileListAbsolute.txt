@@ -1,0 +1,11 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Domain\bin\Debug\net8.0\BlogPost.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Domain\bin\Debug\net8.0\BlogPost.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Domain\bin\Debug\net8.0\BlogPost.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Domain\obj\Debug\net8.0\BlogPost.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Domain\obj\Debug\net8.0\BlogPost.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Domain\obj\Debug\net8.0\BlogPost.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Domain\obj\Debug\net8.0\BlogPost.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Domain\obj\Debug\net8.0\BlogPost.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Domain\obj\Debug\net8.0\refint\BlogPost.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Domain\obj\Debug\net8.0\BlogPost.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\G11\BlogPost\src\BlogPost.Domain\obj\Debug\net8.0\ref\BlogPost.Domain.dll
